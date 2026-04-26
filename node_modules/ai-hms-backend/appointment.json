@@ -1,0 +1,9 @@
+{
+  "patient": "1",
+  "doctor": "1", 
+  "hospital": "1",
+  "date": "2026-04-25",
+  "timeSlot": "10:00 AM",
+  "type": "Diabetes Consultation",
+  "fee": 500
+}

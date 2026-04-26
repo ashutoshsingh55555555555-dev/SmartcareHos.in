@@ -1,0 +1,33 @@
+{
+  "name": "healthmate-hospital-platform",
+  "version": "1.0.0",
+  "description": "AI-powered Hospital Management & Healthcare Platform",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --workspace=backend & npm run dev --workspace=fruntend",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd fruntend && npm run dev",
+    "dev:both": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "npm run build --workspace=backend && npm run build --workspace=fruntend",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd fruntend && npm run build",
+    "start": "npm run dev:both"
+  },
+  "workspaces": [
+    "backend",
+    "fruntend"
+  ],
+  "keywords": [
+    "healthcare",
+    "hospital",
+    "appointments",
+    "ai-symptom-checker",
+    "blood-bank",
+    "pathology",
+    "emergency-services",
+    "job-portal",
+    "mern"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
